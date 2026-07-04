@@ -1,0 +1,9 @@
+api_key.txt
+build/
+out/
+*.obj
+*.exe
+CMakeCache.txt
+CMakeFiles/
+*.csv
+Threat_Reports/*.txt
